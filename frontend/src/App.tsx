@@ -136,7 +136,7 @@ function App() {
                         <div className="todo-text">
                           <strong className="todo-title">{todo.title}</strong>
                           <span className="todo-created-at">
-                            作成日時:{" "}
+                            （作成日時:{" "}
                             {new Date(todo.createdAt).toLocaleString("ja-JP")}）
                           </span>
                         </div>
